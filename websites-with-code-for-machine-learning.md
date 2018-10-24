@@ -6,6 +6,6 @@
 
 > https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8
 
-**(Best for all tutorials all in one)**
+**(Best for all tutorials all *******in one)**
 
 > https://data-flair.training/blogs/python-machine-learning-algorithms/
