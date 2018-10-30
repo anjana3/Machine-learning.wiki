@@ -13,3 +13,7 @@
 **(machine learning algorithms with codes)**
 
 > http://dataaspirant.com/2017/01/30/how-decision-tree-algorithm-works/
+
+**difference between AI & MACHINE LEANRING & DEEP LEARNING**
+
+`https://www.youtube.com/watch?v=WSbgixdC9g8&t=139s`
