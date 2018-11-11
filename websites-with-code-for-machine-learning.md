@@ -17,3 +17,7 @@
 **difference between AI & MACHINE LEANRING & DEEP LEARNING**
 
 `https://www.youtube.com/watch?v=WSbgixdC9g8&t=139s`
+
+**(all codes in the site)**
+
+> https://www.superdatascience.com/machine-learning/
