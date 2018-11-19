@@ -12,3 +12,7 @@
 **(code for linear regression in python)**
 
 > https://towardsdatascience.com/linear-regression-using-python-ce21aa90ade6
+
+datatypes in machine learning
+ 
+> https://towardsdatascience.com/data-types-in-statistics-347e152e8bee
