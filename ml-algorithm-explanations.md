@@ -9,3 +9,6 @@
 **(edureka best machine learning tutorial)**
 
 **https://www.edureka.co/blog/what-is-machine-learning/**
+**(code for linear regression in python)**
+
+> https://towardsdatascience.com/linear-regression-using-python-ce21aa90ade6
