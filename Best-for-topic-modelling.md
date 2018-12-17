@@ -9,3 +9,5 @@
 **in kaggle how to run topic modelling in r**
 
 > https://www.kaggle.com/regiso/tips-and-tricks-for-building-topic-models-in-r
+
+> https://www.tidytextmining.com/topicmodeling.html
