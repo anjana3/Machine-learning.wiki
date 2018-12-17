@@ -15,3 +15,7 @@
 **(excellent tutorial for topic modelling)**
 
 > https://eight2late.wordpress.com/2015/09/29/a-gentle-introduction-to-topic-modeling-using-r/
+
+**(video on r programming for topic modelling)**
+
+> https://www.youtube.com/watch?v=evTuL-RcRpc
