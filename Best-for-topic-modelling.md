@@ -19,3 +19,7 @@
 **(video on r programming for topic modelling)**
 
 > https://www.youtube.com/watch?v=evTuL-RcRpc
+
+**(python in topic modelling)**
+
+> https://towardsdatascience.com/topic-modeling-for-the-new-york-times-news-dataset-1f643e15caac
