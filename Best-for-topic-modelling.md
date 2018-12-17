@@ -5,3 +5,7 @@
 **codes for topic modelling in r programming**
 
 > https://rpubs.com/chrisbail/nlp_and_topic_models
+
+**in kaggle how to run topic modelling in r**
+
+> https://www.kaggle.com/regiso/tips-and-tricks-for-building-topic-models-in-r
