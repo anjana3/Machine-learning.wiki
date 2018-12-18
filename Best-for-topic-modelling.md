@@ -1,4 +1,8 @@
-**best to understand what is topic modelling**
+**correct explanation simple words of topic modeling**
+
+> https://www.kaggle.com/rtatman/nlp-in-r-topic-modelling
+
+**best to understand what is topic modeling**
 
 > https://nlpforhackers.io/topic-modeling/
 
