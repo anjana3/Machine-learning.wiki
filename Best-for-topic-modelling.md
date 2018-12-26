@@ -27,3 +27,7 @@
 **(python in topic modelling)**
 
 > https://towardsdatascience.com/topic-modeling-for-the-new-york-times-news-dataset-1f643e15caac
+
+**(book for text mining in r programming)**
+
+> https://www.tidytextmining.com/index.html
