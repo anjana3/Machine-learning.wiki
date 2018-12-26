@@ -2,6 +2,8 @@
 
 > https://www.kaggle.com/rtatman/nlp-in-r-topic-modelling
 
+> https://datascienceplus.com/evaluation-of-topic-modeling-topic-coherence/
+
 **best to understand what is topic modeling**
 
 > https://nlpforhackers.io/topic-modeling/
