@@ -31,3 +31,7 @@
 **(book for text mining in r programming)**
 
 > https://www.tidytextmining.com/index.html
+
+**(biterm model in python code)]**
+
+> https://gist.github.com/amintos/94117f5f26297b2ad224224ca64214a1
