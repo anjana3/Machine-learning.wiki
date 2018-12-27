@@ -37,3 +37,7 @@
 **(biterm model in python code)]**
 
 > https://gist.github.com/amintos/94117f5f26297b2ad224224ca64214a1
+
+**(codes in r programming LDA,LSA,BI-TERM)**
+
+> https://cran.r-project.org/web/packages/textmineR/vignettes/c_topic_modeling.html
