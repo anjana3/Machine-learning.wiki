@@ -18,7 +18,7 @@
 
 > https://www.tidytextmining.com/topicmodeling.html
 
-**(excellent tutorial for topic modelling)**
+**(excellent tutorial for LDA in topic modelling)**
 
 > https://eight2late.wordpress.com/2015/09/29/a-gentle-introduction-to-topic-modeling-using-r/
 
