@@ -1,3 +1,7 @@
+**(Best site for machine learning algorithms with code )**
+
+> https://data-flair.training/blogs/machine-learning-algorithms-in-python/
+
 **(link for random forest with code)**
 
 > https://www.inertia7.com/projects/55
