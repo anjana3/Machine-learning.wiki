@@ -9,5 +9,10 @@
 **(it is the clinical data set)**
 
 > https://mimic.physionet.org/gettingstarted/overview/
+(Links for data sets)
 
 > https://www.quora.com/Where-can-I-find-data-sets-for-regression
+
+**(datasets from r packages)**
+
+> https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/00Index.html
