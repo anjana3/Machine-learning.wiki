@@ -13,6 +13,8 @@
 
 > https://www.quora.com/Where-can-I-find-data-sets-for-regression
 
+> https://medium.com/datadriveninvestor/the-50-best-public-datasets-for-machine-learning-d80e9f030279
+
 **(datasets from r packages)**
 
 > https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/00Index.html
