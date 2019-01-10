@@ -3,3 +3,5 @@
 > https://www.kaggle.com/roshanchoudhary/bike-sharing-in-r-programming
 
 > https://www.dataquest.io/blog/statistical-learning-for-predictive-modeling-r/
+
+> https://www.edvancer.in/step-step-guide-to-execute-linear-regression-python/
