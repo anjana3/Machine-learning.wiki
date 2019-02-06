@@ -1,5 +1,9 @@
 **(How to implement time series analysis in r in detail)**
 
+> (prefer 1st video in edureka it helps in understanding the time series)
+
+> https://www.youtube.com/watch?v=e8Yw4alG16Q
+
 > https://www.youtube.com/watch?v=wNB8AgZPFLU
 
 **(time series forecasting methods in python)**
