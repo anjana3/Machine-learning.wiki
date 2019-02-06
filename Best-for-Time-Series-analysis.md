@@ -1,5 +1,7 @@
 **(How to implement time series analysis in r in detail)**
 
+> https://www.analyticsvidhya.com/blog/2015/12/complete-tutorial-time-series-modeling/
+
 > (prefer 1st video in edureka it helps in understanding the time series)
 
 > https://www.youtube.com/watch?v=e8Yw4alG16Q
