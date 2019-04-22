@@ -2,6 +2,8 @@
 
 > https://data-flair.training/blogs/machine-learning-algorithms-in-python/
 
+> https://www.machinelearningplus.com/predictive-modeling/how-naive-bayes-algorithm-works-with-example-and-full-code/
+
 **(link for random forest with code)**
 
 > https://www.inertia7.com/projects/55
