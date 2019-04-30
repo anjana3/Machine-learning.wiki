@@ -21,3 +21,7 @@
 datatypes in machine learning
  
 > https://towardsdatascience.com/data-types-in-statistics-347e152e8bee
+
+**(Logistic Regression best with theory)**
+
+> https://medium.com/analytics-vidhya/a-guide-to-machine-learning-in-r-for-beginners-part-5-4c00f2366b90
