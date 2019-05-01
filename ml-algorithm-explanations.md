@@ -2,6 +2,8 @@
 
 > https://blog.exsilio.com/all/accuracy-precision-recall-f1-score-interpretation-of-performance-measures/
 
+> https://towardsdatascience.com/accuracy-precision-recall-or-f1-331fb37c5cb9
+
 **it has good explanation about the algorithms of ml**
 
 > https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11
