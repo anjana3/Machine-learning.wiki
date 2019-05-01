@@ -1,3 +1,7 @@
+**(formulas for the model like senstivity and specifity f1score,precision)**
+
+> https://blog.exsilio.com/all/accuracy-precision-recall-f1-score-interpretation-of-performance-measures/
+
 **it has good explanation about the algorithms of ml**
 
 > https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11
